@@ -1,0 +1,26 @@
+<!-- Modal de Confirmación Global -->
+<div id="modalConfirmar" class="modal" style="display: none;">
+    <div class="modal-content" style="max-width: 500px;">
+        <div class="modal-header">
+            <h3 id="modalConfirmarTitulo"><i class="fas fa-exclamation-triangle"></i> Confirmar Acción</h3>
+            <button class="modal-close-btn" onclick="cerrarModal('modalConfirmar')">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div style="padding: 1.5rem;">
+            <p id="modalConfirmarMensaje" style="margin: 0; font-size: 1rem; line-height: 1.5;">
+                ¿Está seguro de que desea realizar esta acción?
+            </p>
+        </div>
+        
+        <div class="form-actions">
+            <button type="button" class="btn-cancel" onclick="cerrarModal('modalConfirmar')">
+                <i class="fas fa-times"></i> Cancelar
+            </button>
+            <button type="button" id="btnConfirmarAccion" class="btn-confirm">
+                <i class="fas fa-check"></i> Confirmar
+            </button>
+        </div>
+    </div>
+</div>
